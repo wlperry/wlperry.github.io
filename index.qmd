@@ -24,9 +24,7 @@ Bill Perry
 
 I study how streams and lakes respond to land use and invasive species. I teach ecological statistics and data science with R and tidyverse. My laboratory combines field work with laboratory experiments to understand how northern waterways work. I also do a lot of studies using high frequency data collection to better understand detailed changes in ecosystems over time.
 
-[Projects](projects.qmd){.hero-btn .solid} [Google Scholar](https://scholar.google.com/citations?user=YVjQpRsAAAAJ&hl=en){.hero-btn}
-
-[Email me](mailto:wlperry@d.umn.edu){.hero-btn}
+[Projects](projects.qmd){.hero-btn .solid} [Google Scholar](https://scholar.google.com/citations?user=YVjQpRsAAAAJ&hl=en){.hero-btn} [Email me](mailto:wlperry@d.umn.edu){.hero-btn}
 ::::
 ::::::
 
