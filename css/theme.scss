@@ -1,32 +1,35 @@
 /*-- scss:defaults --*/
+// LIGHT theme: UMD maroon & gold
+// Shared component styles live in components.scss; this file only sets colors.
 
-@import 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&display=swap';
+@import 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap';
 
-$font-family: "Atkinson Hyperlegible", sans-serif;
+$font-family-sans-serif: "Atkinson Hyperlegible", system-ui, sans-serif;
+
+$umd-maroon: #7a0019;
+$umd-maroon-dark: #5d0013;
+$umd-gold: #ffcc33;
+
+$primary: $umd-maroon;
+$secondary: #6c757d;
+$link-color: $umd-maroon;
+$link-hover-color: $umd-maroon-dark;
+$headings-color: #2b0a10;
+
+$sidebar-bg: #faf7f2;
+$footer-bg: #faf7f2;
 
 /*-- scss:rules --*/
 
-// .render-commit-push {
-//   padding: 0.5em 0.5em 0em 3em;
-//   margin-top: 5px;
-//   margin-bottom: 5px;
-//   background: #f8f8f8 5px center/3em no-repeat;
-//   border-top: 1px solid #5B888C;
-//   border-bottom: 1px solid #5B888C;
-//   background-image: url("render-commit-push.png"); /* Notice the ../ */
-//   background-size: 2em;
-//   background-position: 0.5em 0.5em;
-// }
-
-// .pull {
-//   padding: 0.5em 0.5em 0em 3em;
-//   margin-top: 5px;
-//   margin-bottom: 5px;
-//   background: #f8f8f8 5px center/3em no-repeat;
-//   border-top: 1px solid #E0A890;
-//   border-bottom: 1px solid #E0A890;
-//   background-image: url("pull.png"); /* Notice the ../ */
-//   background-size: 1em;
-//   background-position: 1em 0.5em;
-// }
-
+// Colors used by components.scss (one place to change the palette)
+:root {
+  --umd-maroon: #{$umd-maroon};
+  --umd-gold: #{$umd-gold};
+  --accent: #{$umd-maroon};          // headings, borders, buttons
+  --accent-strong: #{$umd-maroon-dark};
+  --rule: #{$umd-gold};              // gold rule lines / left borders
+  --card-bg: #ffffff;
+  --card-border: #eadfd0;
+  --tint-bg: #fff8e1;                // pale gold callout background
+  --hero-text: #ffffff;
+}

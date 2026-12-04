@@ -1,22 +1,23 @@
 ---
 title: "Fun Stuff"
-format: 
+format:
   html:
     toc: false
-    toc-depth: 3
-about:
-  template: marquee
-  links:
-    - icon: github
-      href: https://github.com/wlperry
-    - icon: envelope-heart-fill
-      href: mailto:wlperry@d.umn.edu
 ---
 
-## This will be fun stuff eventually
+```{=html}
+<!-- To add more photos: add another ![Caption](images/file.jpg) line inside the
+grid below. Photos are cropped to the same height so the row lines up. -->
+```
 
-![Bill after a cyclecross race](images/wlp_postrace.jpg) This is what I look like when I have had some fun.
+## Cyclocross and Other Adventures
 
-![Bike after a cyclecross race](images/wlbike.jpg)
+This is what I look like when I have had some fun.
 
-## This is what the bike looks like
+::: {.photo-grid layout-ncol="3"}
+![Bill after a cyclocross race](images/wlp_postrace.jpg){fig-alt="Bill in a muddy cycling kit after a cyclocross race"}
+
+![The bike after the same race](images/wlbike.jpg){fig-alt="Muddy cyclocross bike on a car roof rack"}
+
+![Night field work with Bellatrix](images/profile.jpg){fig-alt="Bill and his dog under red light"}
+:::

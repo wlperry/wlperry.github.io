@@ -4,8 +4,12 @@ project:
 
 website:
   title: "Bill Perry's Website"
+  description: "Bill Perry, Department of Biology, University of Minnesota Duluth. Stream ecology, invasion biology, and ecological statistics."
   site-url: "https://wlperry.github.io"
+  favicon: images/course-hex.png
+  image: images/perry.jpg
   search: true
+  open-graph: true
 
   sidebar:
     logo: "images/course-hex.png"
@@ -22,30 +26,35 @@ website:
             text: "About me"
           - href: fun.qmd
             text: "Fun Stuff"
-            
-      # This is where you link out to your separate course websites
+          - href: https://scholar.google.com/citations?user=YVjQpRsAAAAJ&hl=en
+            text: "Publications"
+
+      # Links out to separate course websites
       - section: "My Courses"
         contents:
           - href: https://wlperry.github.io/ecostats_2026/index.html
             text: "Ecological Statistics"
           - href: https://wlperry.github.io/umd_datasci/index.html
             text: "Data Science"
-          # You can easily add the 2 new class links right here later!
-           
-  open-graph: true
+          # Add new class links here
 
   page-footer:
-    left: "© 2026 UMD Perry"
-    right: 
+    left: "© 2026 Bill Perry · University of Minnesota Duluth"
+    right:
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=YVjQpRsAAAAJ&hl=en
+        aria-label: Google Scholar
       - icon: github
         href: https://github.com/wlperry
-      - icon: envelope-heart-fill
+        aria-label: GitHub
+      - icon: envelope-fill
         href: mailto:wlperry@d.umn.edu
+        aria-label: Email
 
 format:
   html:
     theme:
-      light: css/theme.scss
-      dark: css/theme-dark.scss
+      light: [css/theme.scss, css/components.scss]
+      dark: [css/theme-dark.scss, css/components.scss]
     css: styles.css
     toc: true
