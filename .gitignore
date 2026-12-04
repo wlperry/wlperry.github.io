@@ -3,7 +3,7 @@
 _site/
 .quarto/
 # site_libs/ is usually inside docs/, so we ignore any root versions
-site_libs/
+/site_libs/
 
 # --- R Specific Files ---
 .Rproj.user/

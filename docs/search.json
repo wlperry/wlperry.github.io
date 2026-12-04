@@ -66,6 +66,50 @@
     ]
   },
   {
+    "objectID": "fun.html",
+    "href": "fun.html",
+    "title": "Fun Stuff",
+    "section": "",
+    "text": "This is what I look like when I have had some fun.\n\n\n\n\n\n\nBill after a cyclocross race\n\n\n\n\n\n\n\nThe bike after the same race\n\n\n\n\n\n\n\nNight field work with Bellatrix",
+    "crumbs": [
+      "My Homepage",
+      "Fun Stuff"
+    ]
+  },
+  {
+    "objectID": "fun.html#cyclocross-and-other-adventures",
+    "href": "fun.html#cyclocross-and-other-adventures",
+    "title": "Fun Stuff",
+    "section": "",
+    "text": "This is what I look like when I have had some fun.\n\n\n\n\n\n\nBill after a cyclocross race\n\n\n\n\n\n\n\nThe bike after the same race\n\n\n\n\n\n\n\nNight field work with Bellatrix",
+    "crumbs": [
+      "My Homepage",
+      "Fun Stuff"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bill Perry's Website",
+    "section": "",
+    "text": "Bill Perry\n\nDepartment of Biology · University of Minnesota - Duluth\nI study how streams and lakes respond to land use and invasive species. I teach ecological statistics and data science with R and tidyverse. My laboratory combines field work with laboratory experiments to understand how northern waterways work. I also do a lot of studies using high frequency data collection to better understand detailed changes in ecosystems over time.\nProjects Google Scholar\nEmail me",
+    "crumbs": [
+      "My Homepage",
+      "Homepage"
+    ]
+  },
+  {
+    "objectID": "index.html#current-research-at-umd",
+    "href": "index.html#current-research-at-umd",
+    "title": "Bill Perry's Website",
+    "section": "Current Research at UMD",
+    "text": "Current Research at UMD\nMy new laboratory at the University of Minnesota Duluth is developing research programs in:\n\n\n🏙️ Urban Stream Ecology\nHow urbanization affects stream ecosystems and water quality.\n\n\n🦀 Invasion Biology\nContinuing work on rusty crayfish and other invasive species like round goby.\n\n\n🌊 General Stream Ecology\nBroad ecosystem studies of northern Minnesota waterways.\n\n\nSee Projects for more detail, including my previous research at Illinois State University.\n\n🎓 Graduate Opportunities at UM-Duluth\nIf you are interested in doing a masters degree at University of Minnesota Duluth please fee free to contact me.\nFunding available: I have support for graduate research and summer RA positions. Students with a background in ecology, preferably with aquatic sciences and programming in R, are encouraged to reach out.\nPlease email me with:\n\nCurriculum vitae or resume\nUnofficial transcript or list of classes and GPA\nA brief description of your research interests\n\nContact: wlperry@d.umn.edu",
+    "crumbs": [
+      "My Homepage",
+      "Homepage"
+    ]
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
@@ -129,50 +173,6 @@
     "crumbs": [
       "My Homepage",
       "Projects"
-    ]
-  },
-  {
-    "objectID": "fun.html",
-    "href": "fun.html",
-    "title": "Fun Stuff",
-    "section": "",
-    "text": "This is what I look like when I have had some fun.\n\n\n\n\n\n\nBill after a cyclocross race\n\n\n\n\n\n\n\nThe bike after the same race\n\n\n\n\n\n\n\nNight field work with Bellatrix",
-    "crumbs": [
-      "My Homepage",
-      "Fun Stuff"
-    ]
-  },
-  {
-    "objectID": "fun.html#cyclocross-and-other-adventures",
-    "href": "fun.html#cyclocross-and-other-adventures",
-    "title": "Fun Stuff",
-    "section": "",
-    "text": "This is what I look like when I have had some fun.\n\n\n\n\n\n\nBill after a cyclocross race\n\n\n\n\n\n\n\nThe bike after the same race\n\n\n\n\n\n\n\nNight field work with Bellatrix",
-    "crumbs": [
-      "My Homepage",
-      "Fun Stuff"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Bill Perry's Website",
-    "section": "",
-    "text": "Bill Perry\n\nDepartment of Biology · University of Minnesota - Duluth\nI study how streams and lakes respond to land use and invasive species. I teach ecological statistics and data science with R and tidyverse. My laboratory combines field work with laboratory experiments to understand how northern waterways work. I also do a lot of studies using high frequency data collection to better understand detailed changes in ecosystems over time.\nProjects Google Scholar\nEmail me",
-    "crumbs": [
-      "My Homepage",
-      "Homepage"
-    ]
-  },
-  {
-    "objectID": "index.html#current-research-at-umd",
-    "href": "index.html#current-research-at-umd",
-    "title": "Bill Perry's Website",
-    "section": "Current Research at UMD",
-    "text": "Current Research at UMD\nMy new laboratory at the University of Minnesota Duluth is developing research programs in:\n\n\n🏙️ Urban Stream Ecology\nHow urbanization affects stream ecosystems and water quality.\n\n\n🦀 Invasion Biology\nContinuing work on rusty crayfish and other invasive species like round goby.\n\n\n🌊 General Stream Ecology\nBroad ecosystem studies of northern Minnesota waterways.\n\n\nSee Projects for more detail, including my previous research at Illinois State University.\n\n🎓 Graduate Opportunities at UM-Duluth\nIf you are interested in doing a masters degree at University of Minnesota Duluth please fee free to contact me.\nFunding available: I have support for graduate research and summer RA positions. Students with a background in ecology, preferably with aquatic sciences and programming in R, are encouraged to reach out.\nPlease email me with:\n\nCurriculum vitae or resume\nUnofficial transcript or list of classes and GPA\nA brief description of your research interests\n\nContact: wlperry@d.umn.edu",
-    "crumbs": [
-      "My Homepage",
-      "Homepage"
     ]
   }
 ]
