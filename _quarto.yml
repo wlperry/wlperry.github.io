@@ -14,7 +14,7 @@ website:
   sidebar:
     logo: "images/course-hex.png"
     style: "docked"
-    collapse-level: 1
+    collapse-level: 2
     contents:
       - section: "My Homepage"
         contents:
